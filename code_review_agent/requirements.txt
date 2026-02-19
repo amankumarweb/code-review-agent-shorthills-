@@ -1,0 +1,7 @@
+google-adk
+python-dotenv
+gitpython
+radon
+bandit
+pylint
+requests
